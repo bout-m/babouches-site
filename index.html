@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babouches Boutaramt | أحدية بترعمت - Tafraout</title>
+<meta name="description" content="Babouches traditionnelles faites main à Tafraout. بلغة تقليدية مصنوعة يدويا في تافراوت.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c0a07;--gold:#d1a836;--gold-d:#8a6a12;--cream:#f6efe3;--sand:#eadfcb;--red:#8f1d1d;--text:#2a2118;--fh:'Reem Kufi','Tajawal',Georgia,serif;--fb:'Tajawal',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.7 var(--fb);color:var(--text);background:var(--cream)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.25}
+header{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--gold)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px var(--fh);margin-inline-end:auto}
+.brand img{width:44px;height:44px;object-fit:cover;mix-blend-mode:screen}
+nav{display:flex;gap:18px}nav a{text-decoration:none;color:#e7d9b0;font-size:15px}
+.lang{display:flex;gap:4px}
+.lang button{background:none;border:1px solid #5b4b1c;color:#e7d9b0;border-radius:6px;padding:3px 9px;font:500 14px var(--fb);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:11px 20px;font:700 16px var(--fb);text-decoration:none;cursor:pointer}
+.btn:hover{background:#a82424}.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{background:#e0b947}
+.hero{background:var(--ink);color:#f4ead0;padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.hero img{width:100%;max-width:460px;justify-self:center;mix-blend-mode:screen}
+.hero h1{font-size:clamp(30px,5vw,50px);color:var(--gold);margin-bottom:14px}
+.hero p{max-width:34ch;margin-bottom:24px;color:#e7d9b0}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:56px 0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px;color:var(--ink)}
+.sub{color:#6b5a43;margin-bottom:22px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{border:1.5px solid var(--gold-d);background:transparent;color:var(--ink);border-radius:999px;padding:6px 18px;font:500 16px var(--fb);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{background:#fff9ee;border:1px solid var(--sand);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative;border:0;padding:0;background:var(--cream);cursor:zoom-in;display:block;width:100%}
+.card .ph img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--ink);color:var(--gold);border-radius:6px;padding:2px 10px;font-size:14px}
+.card .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px}
+.price{font:700 20px var(--fh);color:var(--red)}
+.meta{font-size:14.5px;color:#6b5a43}
+.card .btn{margin-top:auto;justify-content:center}
+.card.out img{filter:grayscale(.8);opacity:.7}.card.out .btn{background:#8c8576;pointer-events:none}
+.story{background:var(--ink);color:#e7d9b0}
+.story h2{color:var(--gold)}.story p{max-width:62ch;font-size:19px}
+.visit .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:10px}
+.visit h3{font-size:20px;margin-bottom:4px}
+.visit .big{font:700 24px var(--fh);color:var(--red)}
+footer{background:#000;color:#9c8a57;text-align:center;padding:24px 0 90px;font-size:14px}
+.fab{position:fixed;inset-block-end:18px;inset-inline-start:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1faa59;display:grid;place-items:center;box-shadow:0 4px 14px #0006}
+.fab svg{width:32px;fill:#fff}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(560px,94vw);background:var(--cream)}
+dialog::backdrop{background:#000c}
+dialog .g{padding:12px}dialog .main{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+dialog .th{display:flex;gap:8px;margin:10px 0}dialog .th img{width:64px;height:64px;object-fit:cover;border-radius:8px;cursor:pointer;border:2px solid transparent}
+dialog .th img.on{border-color:var(--gold-d)}
+dialog .x{position:absolute;top:8px;inset-inline-end:8px;background:var(--ink);color:var(--gold);border:0;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
+@media(max-width:720px){nav{display:none}.hero .wrap{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero .row{justify-content:center}.hero img{max-width:300px;order:-1}header .btn{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="images/logo.jpg" alt=""><span>Babouches Boutaramt</span></a>
+  <nav><a href="#catalogue" data-t="nav1"></a><a href="#story" data-t="nav2"></a><a href="#visit" data-t="nav3"></a></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-l="ar">ع</button><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+  <a class="btn gold" data-wa href="#" data-t="order"></a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <img src="images/logo.jpg" alt="Babouches Boutaramt - أحدية بترعمت">
+  <div><h1 data-t="h1"></h1><p data-t="hp"></p>
+  <div class="row"><a class="btn gold" href="#catalogue" data-t="see"></a><a class="btn" data-wa href="#" data-t="order"></a></div></div>
+</div></div>
+
+<section id="catalogue"><div class="wrap">
+  <h2 data-t="nav1"></h2><p class="sub" data-t="catsub"></p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="story" class="story"><div class="wrap">
+  <h2 data-t="nav2"></h2><p data-t="story"></p>
+</div></section>
+
+<section id="visit" class="visit"><div class="wrap">
+  <h2 data-t="nav3"></h2>
+  <div class="cols">
+    <div><h3 data-t="addr"></h3><p data-t="addrv"></p><p style="margin-top:12px"><a class="btn" id="map" target="_blank" rel="noopener" data-t="map"></a></p></div>
+    <div><h3 data-t="hours"></h3><p class="big" data-t="hoursv"></p><p class="meta" data-t="alldays"></p></div>
+    <div><h3 data-t="deliv"></h3><p data-t="delivv"></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Babouches Boutaramt · أحدية بترعمت · Tafraout, Maroc</div></footer>
+
+<a class="fab" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.4-.2-3.800 1.200 1.200-3.700-.3-.4A10.600 10.600 0 0 1 16 5.400zm-4 5.300c-.3 0-.7.100-1 .5-.4.400-1.300 1.200-1.300 3s1.300 3.500 1.500 3.700c.2.300 2.600 4.100 6.400 5.600 3.100 1.200 3.700 1 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.300-1.600.2-1.800-.1-.2-.4-.3-.8-.5s-2.200-1.100-2.500-1.200c-.3-.1-.6-.2-.8.200-.2.300-.9 1.200-1.100 1.400-.2.200-.4.300-.8.100-.4-.2-1.600-.6-3-1.900-1.100-1-1.900-2.300-2.100-2.700-.2-.4 0-.6.200-.8l.6-.7c.2-.2.200-.4.400-.6.100-.2.100-.5 0-.7l-1.100-2.600c-.3-.7-.6-.6-.8-.6z"/></svg></a>
+
+<dialog id="dlg"><button class="x" id="dx" aria-label="Close">×</button><div class="g"><img class="main" id="dm" alt=""><div class="th" id="dt"></div><a class="btn" id="dw" href="#" style="width:100%;justify-content:center"></a></div></dialog>
+
+<script>
+/* ===== SETTINGS ===== */
+const SHEET_CSV = "https://docs.google.com/spreadsheets/d/1VMIFQXJVYLCxCBEGwKd_R5oey30VQIofn6YVcQhu9SE/gviz/tq?tqx=out:csv&sheet=catalogue"; // live Google Sheet (must be shared: anyone with the link can view)
+const SHOW_PRICES = false; // false = prices hidden (customers ask on WhatsApp) | true = prices shown
+const WA = "212668321675";
+const MAP = "https://maps.app.goo.gl/ymkTPqqttzqRjB2E9";
+
+const T = {
+ar:{nav1:"الكتالوج",nav2:"قصتنا",nav3:"زورونا",order:"اطلب عبر واتساب",see:"شاهد الموديلات",
+ h1:"بلغة تقليدية مصنوعة يدويا في تافراوت",hp:"نصنع كل زوج بأيدينا منذ أكثر من ثلاثين سنة، بالطريقة التي تعلمناها من آبائنا.",
+ catsub:"اختر موديلك واطلبه مباشرة عبر واتساب.",all:"الكل",men:"رجال",women:"نساء",kids:"أطفال",
+ mad:"درهم",sizes:"المقاسات",colours:"الألوان",ask:"الثمن عبر واتساب",out:"نفد",orderOne:"اطلب هذا الموديل",model:"موديل",
+ story:"في أحدية بترعمت بتافراوت، نصنع البلغة بأيدينا. نمارس هذه الحرفة منذ الصغر، كما كان يفعل آباؤنا، ومنذ أكثر من 30 سنة. كل زوج يُصنع بعناية وبالطريقة التقليدية.",
+ addr:"العنوان",addrv:"أحدية بترعمت، تافراوت، المغرب",map:"افتح الموقع في خرائط Google",hours:"أوقات العمل",hoursv:"من 8:00 صباحا إلى 10:00 مساء",alldays:"كل أيام الأسبوع",
+ deliv:"التوصيل",delivv:"التوصيل داخل المغرب متوفر، ونتفق على الثمن عبر واتساب. للطلبات من خارج المغرب، تواصلوا معنا.",
+ msg:"السلام عليكم، أريد طلب الموديل: ",msg0:"السلام عليكم، أريد الاستفسار عن البلغة."},
+fr:{nav1:"Catalogue",nav2:"Notre histoire",nav3:"Nous rendre visite",order:"Commander sur WhatsApp",see:"Voir les modèles",
+ h1:"Babouches traditionnelles, faites main à Tafraout",hp:"Chaque paire est fabriquée de nos mains depuis plus de trente ans, comme nos parents nous l’ont appris.",
+ catsub:"Choisissez votre modèle et commandez directement sur WhatsApp.",all:"Tous",men:"Hommes",women:"Femmes",kids:"Enfants",
+ mad:"MAD",sizes:"Pointures",colours:"Couleurs",ask:"Prix sur WhatsApp",out:"Épuisé",orderOne:"Commander ce modèle",model:"Modèle",
+ story:"À Babouches Boutaramt, à Tafraout, nos babouches sont faites main sur place. C’est un savoir-faire que nous pratiquons depuis l’enfance, comme nos parents avant nous, depuis plus de 30 ans. Chaque paire est réalisée avec soin, à la façon traditionnelle.",
+ addr:"Adresse",addrv:"Babouches Boutaramt, Tafraout, Maroc",map:"Ouvrir dans Google Maps",hours:"Horaires",hoursv:"De 8h00 à 22h00",alldays:"Tous les jours de la semaine",
+ deliv:"Livraison",delivv:"Livraison partout au Maroc, prix convenu sur WhatsApp. Pour une commande hors du Maroc, contactez-nous.",
+ msg:"Bonjour, je souhaite commander le modèle : ",msg0:"Bonjour, je souhaite me renseigner sur vos babouches."},
+en:{nav1:"Catalogue",nav2:"Our story",nav3:"Visit us",order:"Order on WhatsApp",see:"See the models",
+ h1:"Traditional babouches, handmade in Tafraout",hp:"Every pair is made by our own hands, as it has been for over thirty years, the way our parents taught us.",
+ catsub:"Pick your model and order it directly on WhatsApp.",all:"All",men:"Men",women:"Women",kids:"Kids",
+ mad:"MAD",sizes:"Sizes",colours:"Colours",ask:"Ask the price on WhatsApp",out:"Sold out",orderOne:"Order this model",model:"Model",
+ story:"At Babouches Boutaramt in Tafraout, our babouches are handmade locally. It is a craft we have practised since childhood, as our parents did before us, for more than 30 years. Each pair is made with care, in the traditional way.",
+ addr:"Address",addrv:"Babouches Boutaramt, Tafraout, Morocco",map:"Open in Google Maps",hours:"Opening hours",hoursv:"8:00 AM to 10:00 PM",alldays:"Every day of the week",
+ deliv:"Delivery",delivv:"We deliver across Morocco, with the price agreed on WhatsApp. For orders from abroad, please contact us.",
+ msg:"Hello, I would like to order the model: ",msg0:"Hello, I would like to ask about your babouches."}
+};
+
+/* Built-in catalogue: shown until the Google Sheet is connected (or if it cannot be loaded) */
+let items = [{"code":"model-01","cat":"women","photo":"model-01-1.jpg","stock":true,"name":{"ar":"صباط أبيض","fr":"Chaussures blanches","en":"White Shoes"},"price":"99","sizes":"36 - 41","colours":"White"},{"code":"model-02","cat":"women","photo":"model-02-1.jpg","stock":true,"name":{"ar":"تگنضفت بيضاء","fr":"Tagnidift blanche","en":"White Tagnidift"},"price":"99","sizes":"36 - 41","colours":"White"},{"code":"model-03","cat":"women","photo":"model-03-1.jpg","stock":true,"name":{"ar":"صباط كحل","fr":"Chaussures noires","en":"Black Shoes"},"price":"99","sizes":"36 - 41","colours":"Black"},{"code":"model-04","cat":"women","photo":"model-04-1.jpg","stock":true,"name":{"ar":"تگنضفت كحلة","fr":"Tagnidift noire","en":"Black Tagnidift"},"price":"99","sizes":"36 - 43","colours":"Black"},{"code":"model-05","cat":"women","photo":"model-05-1.jpg","stock":true,"name":{"ar":"صباط نقري","fr":"Chaussures argentées","en":"Silver Shoes"},"price":"99","sizes":"36 - 41","colours":"Silver"},{"code":"model-06","cat":"women","photo":"model-06-1.jpg","stock":true,"name":{"ar":"تگنضفت نقرية","fr":"Tagnidift argentée","en":"Silver Tagnidift"},"price":"99","sizes":"36 - 43","colours":"Silver"},{"code":"model-07","cat":"women","photo":"model-07-1.jpg","stock":true,"name":{"ar":"تگنضفت دهبية","fr":"Tagnidift dorée","en":"Gold Tagnidift"},"price":"99","sizes":"36 - 43","colours":"Gold"},{"code":"model-08","cat":"women","photo":"model-08-1.jpg","stock":true,"name":{"ar":"صباط حمر","fr":"Chaussures rouges","en":"Red Shoes"},"price":"99","sizes":"36 - 41","colours":"Red"},{"code":"model-09","cat":"women","photo":"model-09-1.jpg","stock":true,"name":{"ar":"تگنضفت حمراء","fr":"Tagnidift rouge","en":"Red Tagnidift Takhlalt"},"price":"99","sizes":"36 - 43","colours":"Red"},{"code":"model-10","cat":"women","photo":"model-10-1.jpg","stock":true,"name":{"ar":"تگنضفت عقيق نقرية","fr":"Tagnidift argentée avec agate","en":"Tagnidift silver with agate"},"price":"159","sizes":"36 - 41","colours":"silver"},{"code":"model-11","cat":"women","photo":"model-11-1.jpg","stock":true,"name":{"ar":"تگنضفت عقيق ذهبية","fr":"Tagnidift dorée avec agate","en":"Tagnidift gold with agate"},"price":"159","sizes":"36 - 41","colours":"gold"},{"code":"model-12","cat":"women","photo":"model-12-1.jpg","stock":true,"name":{"ar":"تگنضفت عقيق حمراء","fr":"Tagnidift rouge avec agate","en":"Tagnidift red with agate"},"price":"159","sizes":"36 - 41","colours":"red"},{"code":"model-13","cat":"women","photo":"model-13-1.jpg","stock":true,"name":{"ar":"موبر عقيق حمر","fr":"Mobr rouge avec agate","en":"Mobr red with agate"},"price":"79","sizes":"36 - 41","colours":"red"},{"code":"model-14","cat":"women","photo":"model-14-1.jpg","stock":true,"name":{"ar":"موبر عقيق كحل","fr":"Mobr noire avec agate","en":"Mobr black with agate"},"price":"79","sizes":"36 - 41","colours":"black"},{"code":"model-15","cat":"women","photo":"model-15-1.jpg","stock":true,"name":{"ar":"تگنضفت عقيق بيضاء تاخلالت","fr":"Tagnidift blanche Takhlalt avec agate","en":"White Tagnidift Takhlalt with agate"},"price":"219","sizes":"36 - 41","colours":"White"},{"code":"model-16","cat":"women","photo":"model-16-1.jpg","stock":true,"name":{"ar":"تگنضفت عقيق حمرة تاخلالت","fr":"Tagnidift rouge Takhlalt avec agate","en":"Red Tagnidift Takhlalt with agate"},"price":"219","sizes":"36 - 41","colours":"Red"},{"code":"model-17","cat":"women","photo":"model-17-1.jpg","stock":true,"name":{"ar":"حروف تيفيناغ حمراء","fr":"Lettres tifinaghes rouges","en":"Red Tifinagh Letters"},"price":"109","sizes":"36 - 41","colours":"Red"},{"code":"model-18","cat":"women","photo":"model-18-1.jpg","stock":true,"name":{"ar":"حروف تيفيناغ بيضاء","fr":"Lettres tifinaghes blanches","en":"White Tifinagh Letters"},"price":"109","sizes":"36 - 41","colours":"White"},{"code":"model-19","cat":"women","photo":"model-19-1.jpg","stock":true,"name":{"ar":"حروف تيفيناغ كحلة","fr":"Lettres tifinaghes noires","en":"Black Tifinagh Letters"},"price":"109","sizes":"36 - 41","colours":"Black"},{"code":"model-20","cat":"women","photo":"model-20-1.jpg","stock":true,"name":{"ar":"موبر تزرزيت حمر","fr":"Mobr Tazerzite rouge","en":"Red Tazerzite Mobr"},"price":"79","sizes":"36 - 42","colours":"Red"},{"code":"model-21","cat":"women","photo":"model-21-1.jpg","stock":true,"name":{"ar":"موبر تزرزيت كحل","fr":"Mobr Tazerzite noir","en":"Black Tazerzite Mobr"},"price":"79","sizes":"36 - 42","colours":"Black"},{"code":"model-22","cat":"women","photo":"model-22-1.jpg","stock":true,"name":{"ar":"تنشبلت بيضاء","fr":"Tanchbalt blanche","en":"White Tanchbalt"},"price":"99","sizes":"36 - 42","colours":"White"},{"code":"model-23","cat":"women","photo":"model-23-1.jpg","stock":true,"name":{"ar":"تنشبلت حمراء","fr":"Tanchbalt rouge","en":"Red Tanchbalt"},"price":"99","sizes":"36 - 42","colours":"Red"},{"code":"model-24","cat":"women","photo":"model-24-1.jpg","stock":true,"name":{"ar":"موبر زرق","fr":"Mobr bleu","en":"Blue Mobr"},"price":"79","sizes":"36 - 41","colours":"Blue"},{"code":"model-02K","cat":"kids","photo":"model-02-1.jpg","stock":true,"name":{"ar":"تگنضفت بيضاء للأطفال","fr":"Tagnidift blanche enfant","en":"White Tagnidift kids"},"price":"69","sizes":"21 - 35","colours":"White"},{"code":"model-20K","cat":"kids","photo":"model-20-1.jpg","stock":true,"name":{"ar":"موبر تزرزيت حمر للأطفال","fr":"Mobr Tazerzite rouge enfant","en":"Red Tazerzite Mobr kids"},"price":"69","sizes":"21 - 35","colours":"Red"},{"code":"model-22K","cat":"kids","photo":"model-22-1.jpg","stock":true,"name":{"ar":"تنشبلت بيضاء للأطفال","fr":"Tanchbalt blanche enfant","en":"White Tanchbalt kids"},"price":"69","sizes":"21 - 35","colours":"White"},{"code":"model-23K","cat":"kids","photo":"model-23-1.jpg","stock":true,"name":{"ar":"تنشبلت حمراء للأطفال","fr":"Tanchbalt rouge enfant","en":"Red Tanchbalt kids"},"price":"69","sizes":"21 - 35","colours":"Red"},{"code":"model-09K","cat":"kids","photo":"model-09-1.jpg","stock":true,"name":{"ar":"تگنضفت حمراء للأطفال","fr":"Tagnidift rouge enfant","en":"Red Tagnidift Takhlalt kids"},"price":"69","sizes":"21 - 35","colours":"Red"},{"code":"model-03K","cat":"kids","photo":"model-03-1.jpg","stock":true,"name":{"ar":"صباط كحل للأطفال","fr":"Chaussures noires enfant","en":"Black Shoes kids"},"price":"69","sizes":"21 - 35","colours":"Black"},{"code":"model-04K","cat":"kids","photo":"model-04-1.jpg","stock":true,"name":{"ar":"تگنضفت كحلة للأطفال","fr":"Tagnidift noire enfant","en":"Black Tagnidift kids"},"price":"69","sizes":"21 - 35","colours":"Black"},{"code":"model-06K","cat":"kids","photo":"model-06-1.jpg","stock":true,"name":{"ar":"تگنضفت نقرية للأطفال","fr":"Tagnidift argentée enfant","en":"Silver Tagnidift kids"},"price":"69","sizes":"21 - 35","colours":"Silver"},{"code":"model-07K","cat":"kids","photo":"model-07-1.jpg","stock":true,"name":{"ar":"تگنضفت دهبية للأطفال","fr":"Tagnidift dorée enfant","en":"Gold Tagnidift kids"},"price":"69","sizes":"21 - 35","colours":"Gold"},{"code":"model-08K","cat":"kids","photo":"model-08-1.jpg","stock":true,"name":{"ar":"صباط حمر للأطفال","fr":"Chaussures rouges enfant","en":"Red Shoes kids"},"price":"69","sizes":"21 - 35","colours":"Red"},{"code":"model-21K","cat":"kids","photo":"model-21-1.jpg","stock":true,"name":{"ar":"موبر تزرزيت كحل للأطفال","fr":"Mobr Tazerzite noir enfant","en":"Black Tazerzite Mobr kids"},"price":"69","sizes":"21 - 35","colours":"Black"},{"code":"model-25","cat":"men","photo":"model-25-1.jpg","stock":true,"name":{"ar":"بلغة صفراء","fr":"Babouche jaune","en":"Yellow Babouche"},"price":"119","sizes":"39 - 45","colours":"Yellow"},{"code":"model-26","cat":"men","photo":"model-26-1.jpg","stock":true,"name":{"ar":"بلغة كحلة","fr":"Babouche noire","en":"Black Babouche"},"price":"119","sizes":"39 - 45","colours":"Black"},{"code":"model-27","cat":"men","photo":"model-27-1.jpg","stock":true,"name":{"ar":"بلغة حمراء رجالية","fr":"Babouche rouge pour homme","en":"Red Men's Babouche"},"price":"119","sizes":"39 - 45","colours":"Red"},{"code":"model-28","cat":"men","photo":"model-28-1.jpg","stock":true,"name":{"ar":"بلغة خضراء","fr":"Babouche verte","en":"Green Babouche"},"price":"119","sizes":"39 - 45","colours":"Green"},{"code":"model-29","cat":"men","photo":"model-29-1.jpg","stock":true,"name":{"ar":"بلغة مارون","fr":"Babouche bordeaux","en":"Burgundy Babouche"},"price":"119","sizes":"39 - 45","colours":"Burgundy"},{"code":"model-30","cat":"men","photo":"model-30-1.jpg","stock":true,"name":{"ar":"بلغة صفراء بالخنجر","fr":"Babouche jaune avec poignard","en":"Yellow Babouche with Dagger"},"price":"129","sizes":"39 - 45","colours":"Yellow"},{"code":"model-25K","cat":"kids","photo":"model-25-1.jpg","stock":true,"name":{"ar":"بلغة صفراء للأطفال","fr":"Babouche jaune enfant","en":"Yellow Babouche kids"},"price":"79","sizes":"21 - 38","colours":"Yellow"},{"code":"model-26K","cat":"kids","photo":"model-26-1.jpg","stock":true,"name":{"ar":"بلغة كحلة للأطفال","fr":"Babouche noire enfant","en":"Black Babouche kids"},"price":"79","sizes":"21 - 38","colours":"Black"},{"code":"model-29K","cat":"kids","photo":"model-29-1.jpg","stock":true,"name":{"ar":"بلغة مارون للأطفال","fr":"Babouche bordeaux enfant","en":"Burgundy Babouche kids"},"price":"79","sizes":"21 - 38","colours":"Burgundy"}];
+let lang = "ar", filter = "all";
+try{lang = localStorage.getItem("lang") || "ar"}catch(e){}
+const $ = s => document.querySelector(s);
+
+function catOf(v){v=(v||"").toLowerCase();return /women|femme|نساء|امرأة/.test(v)?"women":/kid|enfant|أطفال|اطفال/.test(v)?"kids":/men|homme|رجال/.test(v)?"men":""}
+function parseCSV(t){const r=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c=='"')q=true;else if(c==","){row.push(f);f=""}
+ else if(c=="\n"||c=="\r"){if(c=="\r"&&t[i+1]=="\n")i++;row.push(f);r.push(row);row=[];f=""}else f+=c}
+ if(f||row.length){row.push(f);r.push(row)}return r}
+async function load(){
+ if(!SHEET_CSV)return;
+ try{const res=await fetch(SHEET_CSV);if(!res.ok)throw 0;const rows=parseCSV(await res.text());
+  const h=rows[0].map(x=>x.trim().toLowerCase().replace(/^\uFEFF/,""));const g=(r,k)=>(r[h.indexOf(k)]||"").trim();
+  const list=rows.slice(1).filter(r=>g(r,"code")&&g(r,"photo")).map(r=>({code:g(r,"code"),cat:catOf(g(r,"category")),photo:g(r,"photo"),
+   stock:!/^(no|non|0|false|لا)$/i.test(g(r,"in_stock")),name:{ar:g(r,"name_ar"),fr:g(r,"name_fr"),en:g(r,"name_en")},
+   price:g(r,"price_mad"),sizes:g(r,"sizes"),colours:g(r,"colours")}));
+  if(list.length)items=list}catch(e){console.warn("Sheet not loaded, showing default list")}
+}
+const waLink=m=>"https://wa.me/"+WA+"?text="+encodeURIComponent(m||T[lang].msg0);
+const nameOf=it=>it.name[lang]||it.name.ar||it.name.fr||it.name.en||(T[lang].model+" "+it.code.replace(/^model-/,""));
+const msgOf=it=>T[lang].msg+nameOf(it)+" ("+it.code+")";
+
+function render(){
+ const t=T[lang];
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ document.querySelectorAll("[data-wa]").forEach(e=>e.href=waLink());
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+ $("#map").href=MAP;$("#yr").textContent=new Date().getFullYear();
+ const cats=["all",...["men","women","kids"].filter(c=>items.some(i=>i.cat===c))];
+ $("#filters").innerHTML=cats.map(c=>`<button data-f="${c}" aria-pressed="${c===filter}">${t[c]}</button>`).join("");
+ const list=items.filter(i=>filter==="all"||i.cat===filter);
+ $("#grid").innerHTML=list.map(i=>{const k=items.indexOf(i);
+  return `<article class="card${i.stock?"":" out"}"><button class="ph" data-i="${k}" aria-label="${nameOf(i)}"><img loading="lazy" src="images/${i.photo}" alt="${nameOf(i)}">${i.stock?"":`<span class="tag">${t.out}</span>`}</button>
+  <div class="in"><h3>${nameOf(i)}</h3>
+  <div class="price">${SHOW_PRICES&&i.price?i.price+" "+t.mad:`<span class="meta">${t.ask}</span>`}</div>
+  ${i.sizes?`<div class="meta">${t.sizes}: ${i.sizes}</div>`:""}${i.colours?`<div class="meta">${t.colours}: ${i.colours}</div>`:""}
+  <a class="btn" href="${waLink(msgOf(i))}" target="_blank" rel="noopener">${t.orderOne}</a></div></article>`}).join("");
+}
+function openItem(k){
+ const i=items[k],base=i.photo.replace(/-\d+\.[a-z]+$/i,""),ext=(i.photo.match(/\.[a-z]+$/i)||[".jpg"])[0];
+ const srcs=[1,2,3,4].map(n=>"images/"+base+"-"+n+ext);
+ $("#dm").src=srcs[0];$("#dm").alt=nameOf(i);$("#dt").innerHTML="";
+ const w=$("#dw");w.href=waLink(msgOf(i));w.target="_blank";w.textContent=T[lang].orderOne;
+ srcs.forEach((s,n)=>{const im=new Image();im.onload=()=>{im.className=n?"":"on";im.onclick=()=>{$("#dm").src=s;$("#dt").querySelectorAll("img").forEach(x=>x.classList.toggle("on",x===im))};$("#dt").append(im)};im.src=s;im.alt=""});
+ $("#dlg").showModal();
+}
+document.addEventListener("click",e=>{
+ const l=e.target.closest("[data-l]");if(l){lang=l.dataset.l;try{localStorage.setItem("lang",lang)}catch(x){}render();return}
+ const f=e.target.closest("[data-f]");if(f){filter=f.dataset.f;render();return}
+ const p=e.target.closest(".ph");if(p){openItem(+p.dataset.i);return}
+ if(e.target.id==="dx"||e.target.id==="dlg")$("#dlg").close();
+});
+render();load().then(render);
+</script>
+</body>
+</html>
